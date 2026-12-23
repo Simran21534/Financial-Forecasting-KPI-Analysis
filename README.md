@@ -44,3 +44,7 @@ Dashboard screenshots will be added here.
 Author
 
 Simran Khatun
+
+## Financial Performance Dashboard
+
+![Financial Dashboard](financial_dashboard.png)
